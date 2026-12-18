@@ -1,0 +1,1 @@
+{"name":"918-paws-competition","version":"2.0.0","private":true,"type":"module","scripts":{"build":"python3 scripts/build.py","test":"node scripts/verify.mjs"}}

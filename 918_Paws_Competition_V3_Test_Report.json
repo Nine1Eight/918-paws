@@ -1,0 +1,407 @@
+{
+  "project": "918 Paws Competition v3",
+  "attribution": "Matthew Blake Ward / 918 Technologies",
+  "status": "VERIFIED prototype; simulated funds only; not submitted",
+  "deployment": {
+    "status": "succeeded",
+    "site": "https://paws-visual-qr-918.nine1eight.chatgpt.site/",
+    "campaign": "https://paws-visual-qr-918.nine1eight.chatgpt.site/c/maple-demo",
+    "project_id": "appgprj_6b24dc9b47748191bdd3bca8381a8b96",
+    "version": 2,
+    "commit": "8a7240f3563f01a33b7bacef4005d655b65d98f7",
+    "deployment_id": "appgdep_6b24e7f8d81881918ad0083a64da468f"
+  },
+  "worker_local": {
+    "checks": [
+      "generator served",
+      "launch PNG unchanged",
+      "public campaign created and idempotent",
+      "unsafe and credential-bearing URLs rejected",
+      "cross-origin POST rejected",
+      "campaign destination opens",
+      "paced correct answer credits 65/35 once; replay rejected",
+      "fast correct round held with zero credit",
+      "wrong answer earns zero",
+      "invalid gifts rejected",
+      "simulated $5 gift credited once",
+      "ledger chain and totals verified",
+      "independent browser session has zero balance",
+      "per-sponsor cap closes after 20 qualifying rounds",
+      "concurrent duplicate credit succeeds only once",
+      "expired session restarts isolated demo"
+    ],
+    "pass": 16,
+    "total": 16,
+    "test_clock": "deterministic server clock; not client input",
+    "engine": "Worker fetch with SQLite D1-compatible adapter",
+    "campaign_id": "89f7d398d83e406cbba3c5debe140cb3",
+    "ledger": {
+      "schema": "918-paws-v2",
+      "campaign": "89f7d398d83e406cbba3c5debe140cb3",
+      "mode": "SIMULATED",
+      "records": [
+        [
+          0,
+          "ebb72c1b574846dfa88f2c7e8318b58a",
+          "sponsor",
+          2,
+          [
+            2000,
+            4000,
+            5000,
+            3000,
+            6000
+          ],
+          0,
+          1,
+          65,
+          35,
+          "approved",
+          "0000000000000000000000000000000000000000000000000000000000000000",
+          "c199e953c2b0b1fe1d44133c75bc65e439b8abc6c42a7d431dbb5da618b88ef2"
+        ],
+        [
+          1,
+          "66271212452e446185b681967234e40e",
+          "sponsor",
+          3,
+          [
+            1000,
+            1000,
+            1000,
+            1000,
+            1000
+          ],
+          0,
+          1,
+          0,
+          0,
+          "held",
+          "c199e953c2b0b1fe1d44133c75bc65e439b8abc6c42a7d431dbb5da618b88ef2",
+          "5d37df561ed3749ec7c1dcf9161902773663204289702e05eea52e7daa6e39a8"
+        ],
+        [
+          2,
+          "578b6806c4554648ab62f3595d5d882e",
+          "sponsor",
+          4,
+          [
+            2000,
+            4000,
+            5000,
+            3000,
+            6000
+          ],
+          0,
+          0,
+          0,
+          0,
+          "wrong",
+          "5d37df561ed3749ec7c1dcf9161902773663204289702e05eea52e7daa6e39a8",
+          "18ea92cd5d022c344a4484e69600c00354cb54963fcd70ea7472874d70f1156f"
+        ],
+        [
+          3,
+          "c30d58480ee2413b88c9d48ef1bba934",
+          "gift",
+          -1,
+          [],
+          500,
+          0,
+          500,
+          0,
+          "simulated",
+          "18ea92cd5d022c344a4484e69600c00354cb54963fcd70ea7472874d70f1156f",
+          "3bf84b96edee4276fc0cb0c31e40b1bc5755aa344e8fecf71587c35891656c50"
+        ]
+      ],
+      "head": "3bf84b96edee4276fc0cb0c31e40b1bc5755aa344e8fecf71587c35891656c50",
+      "totals": {
+        "care": 565,
+        "ops": 35,
+        "gifts": 500,
+        "approved": 1,
+        "held": 1,
+        "wrong": 1,
+        "cap": 0,
+        "spend": [
+          0,
+          0,
+          100,
+          0,
+          0
+        ],
+        "records": 4
+      },
+      "weights": [
+        5.744931320518298,
+        -4.747906074501212,
+        0.3007359713555438,
+        -10.24583626202258
+      ],
+      "cap_per_sponsor": 2000,
+      "unit": "integer cents; timings integer milliseconds"
+    },
+    "model_weights": [
+      5.744931320518298,
+      -4.747906074501212,
+      0.3007359713555438,
+      -10.24583626202258
+    ],
+    "selected_model_logit": -6.129768160158518,
+    "fast_model_logit": 4.855497299889165
+  },
+  "live_browser": {
+    "status": "VERIFIED",
+    "description": "Accessed integrated generator, opened Maple campaign, completed five cards, correct recall, approved, tested simulated $5 gift, exported ledger. Actual public UI; no payment.",
+    "ledger": {
+      "schema": "918-paws-v2",
+      "campaign": "maple-demo",
+      "mode": "SIMULATED",
+      "records": [
+        [
+          0,
+          "53d0e8d397794c9a94d7794724169074",
+          "sponsor",
+          0,
+          [
+            7123,
+            5598,
+            5288,
+            4553,
+            7627
+          ],
+          0,
+          1,
+          65,
+          35,
+          "approved",
+          "0000000000000000000000000000000000000000000000000000000000000000",
+          "157002afcc08ed229a8464a2b3466774984a0975d7d712d32b22f302c4162971"
+        ],
+        [
+          1,
+          "5c4a255e5d384d4a9bfaf30beeb4cec5",
+          "gift",
+          -1,
+          [],
+          500,
+          0,
+          500,
+          0,
+          "simulated",
+          "157002afcc08ed229a8464a2b3466774984a0975d7d712d32b22f302c4162971",
+          "3ba1ce1ce54caa130c2e464cc67f881d7c4435fa8217994f0fd2317650f2bc55"
+        ]
+      ],
+      "head": "3ba1ce1ce54caa130c2e464cc67f881d7c4435fa8217994f0fd2317650f2bc55",
+      "totals": {
+        "care": 565,
+        "ops": 35,
+        "gifts": 500,
+        "approved": 1,
+        "held": 0,
+        "wrong": 0,
+        "cap": 0,
+        "spend": [
+          100,
+          0,
+          0,
+          0,
+          0
+        ],
+        "records": 2
+      },
+      "weights": [
+        5.744931320518298,
+        -4.747906074501212,
+        0.3007359713555438,
+        -10.24583626202258
+      ],
+      "cap_per_sponsor": 2000,
+      "unit": "integer cents; timings integer milliseconds"
+    },
+    "observed_head_matches_export": true
+  },
+  "qr": {
+    "previous_broad_optical": {
+      "pass": 346,
+      "total": 348
+    },
+    "launch": {
+      "pass": 26,
+      "total": 26,
+      "sha256": "a13e967e87436ca5dc884962bffe7c8630f953b967b104453805ef38f6ae5717"
+    },
+    "integrated_campaign_optical": {
+      "β": {
+        "conditions": {
+          "full": {
+            "zbar": true,
+            "zxing": true
+          },
+          "320-png": {
+            "zbar": true,
+            "zxing": true
+          },
+          "320-jpg75": {
+            "zbar": true,
+            "zxing": true
+          },
+          "480-png": {
+            "zbar": true,
+            "zxing": true
+          },
+          "480-jpg75": {
+            "zbar": true,
+            "zxing": true
+          },
+          "640-png": {
+            "zbar": true,
+            "zxing": true
+          },
+          "640-jpg75": {
+            "zbar": true,
+            "zxing": true
+          },
+          "900-png": {
+            "zbar": true,
+            "zxing": true
+          },
+          "900-jpg75": {
+            "zbar": true,
+            "zxing": true
+          },
+          "1200-png": {
+            "zbar": true,
+            "zxing": true
+          },
+          "1200-jpg75": {
+            "zbar": true,
+            "zxing": true
+          },
+          "rot12": {
+            "zbar": true,
+            "zxing": true
+          },
+          "blur1.1": {
+            "zbar": true,
+            "zxing": true
+          }
+        },
+        "passed": 26,
+        "total": 26
+      },
+      "σ": {
+        "conditions": {
+          "full": {
+            "zbar": true,
+            "zxing": true
+          },
+          "320-png": {
+            "zbar": true,
+            "zxing": true
+          },
+          "320-jpg75": {
+            "zbar": true,
+            "zxing": true
+          },
+          "480-png": {
+            "zbar": true,
+            "zxing": true
+          },
+          "480-jpg75": {
+            "zbar": true,
+            "zxing": true
+          },
+          "640-png": {
+            "zbar": true,
+            "zxing": true
+          },
+          "640-jpg75": {
+            "zbar": true,
+            "zxing": true
+          },
+          "900-png": {
+            "zbar": true,
+            "zxing": true
+          },
+          "900-jpg75": {
+            "zbar": true,
+            "zxing": true
+          },
+          "1200-png": {
+            "zbar": true,
+            "zxing": true
+          },
+          "1200-jpg75": {
+            "zbar": true,
+            "zxing": true
+          },
+          "rot12": {
+            "zbar": true,
+            "zxing": true
+          },
+          "blur1.1": {
+            "zbar": true,
+            "zxing": true
+          }
+        },
+        "passed": 26,
+        "total": 26
+      }
+    },
+    "known_grid_qr": {
+      "decoded": "https://paws-visual-qr-918.nine1eight.chatgpt.site/c/maple-demo",
+      "zero_rs_syndromes": 130
+    },
+    "video_intro": {
+      "ZBar_and_ZXing_decode_both_codes": true,
+      "checks_passed": 4,
+      "checks_total": 4,
+      "frame_second": 3
+    }
+  },
+  "notebook": {
+    "code_cells": 11,
+    "fresh_process_pass": 11,
+    "nbformat_valid": true,
+    "offline": true,
+    "kaggle_hosted_execution": "UNVERIFIED — not uploaded or submitted",
+    "integrated_negative_controls_rejected": 6,
+    "previous_negative_controls_rejected": 8
+  },
+  "video": {
+    "seconds": 178,
+    "resolution": "1280x720",
+    "codec": "H.264/AAC",
+    "full_decode_pass": true,
+    "narration": "synthesized voice; actual live UI screenshots and verified data visualization"
+  },
+  "writeup": {
+    "words": 1294,
+    "under_1500": true
+  },
+  "files": {
+    "918_Paws_Competition_v3.ipynb": {
+      "bytes": 428053,
+      "sha256": "f408dd5a26945485c8e2c7263eace0dcf8766372ff9329391b50711d1f76c2d3"
+    },
+    "918_Paws_Demo_v3.mp4": {
+      "bytes": 2743890,
+      "sha256": "3a72f2fefcaa4f2c4cbe86f2cbe5b6b4e58d1afd6bab32c0adf47ede8901aade"
+    },
+    "918_Paws_AI_Fur_Good_Writeup_v3.md": {
+      "bytes": 8887,
+      "sha256": "e39c46617b82d992fdf38b525fd9d83c76ea72992436036414516e7a035f210b"
+    }
+  },
+  "limits": [
+    "No actual donations, sponsor contracts, processor integration or animal-care outcomes.",
+    "Sponsor cap per demo session, not real global contractual budget.",
+    "Phone cameras, physical print and fundraising conversion unverified.",
+    "Model uses synthetic timing data, not confirmed human/abuse labels.",
+    "Ledger chain requires independent head custody and settlement reconciliation.",
+    "No Kaggle notebook run or competition submission performed."
+  ]
+}

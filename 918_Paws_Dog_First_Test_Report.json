@@ -1,0 +1,130 @@
+{
+  "status": "VERIFIED software preflight; external publication and submission pending",
+  "attribution": "Matthew Blake Ward / 918 Technologies",
+  "entry_image": {
+    "destination": "https://paws-visual-qr-918.nine1eight.chatgpt.site/c/maple-demo",
+    "sha256": "fd833e1c5249fd4bdd87c208233590632ed11f7b37515c19fa482a1b377801d8",
+    "dimensions": [
+      1802,
+      1802
+    ],
+    "decoder": "ZBar via native libzbar",
+    "checks": {
+      "original": {
+        "payload": "https://paws-visual-qr-918.nine1eight.chatgpt.site/c/maple-demo",
+        "pass": true
+      },
+      "320-png": {
+        "payload": "https://paws-visual-qr-918.nine1eight.chatgpt.site/c/maple-demo",
+        "pass": true
+      },
+      "320-jpg75": {
+        "payload": "https://paws-visual-qr-918.nine1eight.chatgpt.site/c/maple-demo",
+        "pass": true
+      },
+      "480-png": {
+        "payload": "https://paws-visual-qr-918.nine1eight.chatgpt.site/c/maple-demo",
+        "pass": true
+      },
+      "480-jpg75": {
+        "payload": "https://paws-visual-qr-918.nine1eight.chatgpt.site/c/maple-demo",
+        "pass": true
+      },
+      "640-png": {
+        "payload": "https://paws-visual-qr-918.nine1eight.chatgpt.site/c/maple-demo",
+        "pass": true
+      },
+      "640-jpg75": {
+        "payload": "https://paws-visual-qr-918.nine1eight.chatgpt.site/c/maple-demo",
+        "pass": true
+      },
+      "900-png": {
+        "payload": "https://paws-visual-qr-918.nine1eight.chatgpt.site/c/maple-demo",
+        "pass": true
+      },
+      "900-jpg75": {
+        "payload": "https://paws-visual-qr-918.nine1eight.chatgpt.site/c/maple-demo",
+        "pass": true
+      },
+      "1200-png": {
+        "payload": "https://paws-visual-qr-918.nine1eight.chatgpt.site/c/maple-demo",
+        "pass": true
+      },
+      "1200-jpg75": {
+        "payload": "https://paws-visual-qr-918.nine1eight.chatgpt.site/c/maple-demo",
+        "pass": true
+      },
+      "rotation-12": {
+        "payload": "https://paws-visual-qr-918.nine1eight.chatgpt.site/c/maple-demo",
+        "pass": true
+      },
+      "blur-1.1": {
+        "payload": "https://paws-visual-qr-918.nine1eight.chatgpt.site/c/maple-demo",
+        "pass": true
+      }
+    },
+    "passed": 13,
+    "total": 13
+  },
+  "video": {
+    "duration_seconds": 168.012,
+    "title_frame_seconds": 3,
+    "decoded_payload": "https://paws-visual-qr-918.nine1eight.chatgpt.site/c/maple-demo",
+    "full_video_decode_pass": true,
+    "edit": "new 10-second silent dog-only opening; reused existing narrated demonstration after 20 seconds"
+  },
+  "fresh_live_browser": {
+    "maple_campaign_loaded": true,
+    "campaign_to_generator_navigation": true,
+    "generator_to_campaign_navigation": true,
+    "campaign_url": "https://paws-visual-qr-918.nine1eight.chatgpt.site/c/maple-demo",
+    "public_site_access": "public; Sites version 2"
+  },
+  "fresh_worker_checks": {
+    "passed": 16,
+    "total": 16,
+    "checks": [
+      "generator served",
+      "launch PNG unchanged",
+      "public campaign created and idempotent",
+      "unsafe and credential-bearing URLs rejected",
+      "cross-origin POST rejected",
+      "campaign destination opens",
+      "paced correct answer credits 65/35 once; replay rejected",
+      "fast correct round held with zero credit",
+      "wrong answer earns zero",
+      "invalid gifts rejected",
+      "simulated $5 gift credited once",
+      "ledger chain and totals verified",
+      "independent browser session has zero balance",
+      "per-sponsor cap closes after 20 qualifying rounds",
+      "concurrent duplicate credit succeeds only once",
+      "expired session restarts isolated demo"
+    ]
+  },
+  "prior_evidence": {
+    "optical_checks": "26/26 for each of two Maple campaign QR styles, ZBar and ZXing",
+    "public_notebook_hosted_run": "COMPLETE, v2, 25.7s (prior publication preflight)"
+  },
+  "limitations": [
+    "Phone camera and printed-material scanning not verified.",
+    "Visible QR finder and data patterns remain.",
+    "Illustrative pet; simulated funds only; no actual donations or sponsor settlement.",
+    "GitHub source push, YouTube publication, notebook platform license display and final eligibility checks are pending or unverified.",
+    "No final submission made."
+  ],
+  "files": {
+    "918_Paws_Dog_Entry_QR.png": {
+      "sha256": "fd833e1c5249fd4bdd87c208233590632ed11f7b37515c19fa482a1b377801d8",
+      "size_bytes": 1473065
+    },
+    "918_Paws_Dog_First_Demo.mp4": {
+      "sha256": "87097117f651f774f236a601b72f8c5904563c4d7a61de0184103598d62e63b2",
+      "size_bytes": 3396114
+    },
+    "918_Paws_Dog_First_Writeup.md": {
+      "sha256": "dba778a3f784b4c4b7eb2f327d03cc22f356980d684b5556d57143da9bdd6123",
+      "size_bytes": 9733
+    }
+  }
+}
